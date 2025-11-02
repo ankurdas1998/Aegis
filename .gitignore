@@ -1,0 +1,65 @@
+# ==========================
+# Node.js / Express Essentials
+# ==========================
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Environment Files (sensitive info)
+.env
+.env.*
+!.env.example  # keep example for documentation
+
+# ==========================
+# Logs and Runtime Data
+# ==========================
+logs/
+*.log
+log.txt
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================
+# Database / Backup Files
+# ==========================
+*.sql
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# ==========================
+# Build / Output / Coverage
+# ==========================
+dist/
+build/
+coverage/
+.nyc_output/
+tmp/
+temp/
+.cache/
+
+# ==========================
+# IDE / Editor Files
+# ==========================
+.vscode/
+
+
+# ==========================
+# NPM / Package Distribution
+# ==========================
+# Prevent publishing unnecessary files
+.npmignore
+*.tgz
+
+# ==========================
+# Project Specific
+# ==========================
+# Aegis database or cache files
+src/database/*.sqlite
+src/database/*.db
+
+# Ignore anything that could leak credentials or secrets
+src/config/*.json
