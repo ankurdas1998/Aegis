@@ -263,6 +263,5 @@ app.use("/api/v1/profile", profileRoute);
 
 ---
 
-## License
-
-MIT License © 2025 ANKUR DAS
+**Built and maintained by [Ankur Das](https://github.com/ankurdas1998)**  
+Licensed under the [ISC License](./LICENSE.txt).

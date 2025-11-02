@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: ISC
+// Copyright (c) 2025 Ankur Das
+
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 

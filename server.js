@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: ISC
+// Copyright (c) 2025 Ankur Das
+
 import dotenv from "dotenv";
 dotenv.config();
 
